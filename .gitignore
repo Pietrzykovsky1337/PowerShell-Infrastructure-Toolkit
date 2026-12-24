@@ -1,0 +1,7 @@
+reports/
+*.csv
+*.log
+*.clixml
+*.pfx
+*.key
+.env
